@@ -1,4 +1,4 @@
-const CACHE='tangram2-sesi-final-20261201';
+const CACHE='tangram2-sesi-final-20261201-v2';
 const CORE=[
  './aulas/5ano/revisao-final-robotica-sesi.html',
  './aulas/1ano/se-liga-quimica-agro.html',
